@@ -1,0 +1,9 @@
+Erro na linha 1: A função async está ausente e ela vem primeiro que function e por último  o buscarPost();
+Erro na linha 2: A variavel ID está maiúsculo, mas o parâmentro id é minusculo;
+Erro na linha 5: Está faltando o await antes de fetch, para esperar a resposta da requisição;
+Erro na linha 7: A condição if if (resposta.ok) está incorreta, Deveria ser !resposta.ok para lançar erro quando falhar;
+Erro na linha 11: Falta await antes de resposta.json() para converter a resposta de forma correta;
+Erro na linha 13: A propriedade API retornada deve ser em Inglês post.title, e não em português post.titulo;
+Erro na linha 15: No bloco catch falta declarar o paramêtro (erro), para que erro.mensage funcione na próxima linha.
+
+Erro no HTML.
